@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "656751697517",
+    "project_id": "cidade-viva-ab633",
+    "storage_bucket": "cidade-viva-ab633.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:656751697517:android:3e4798e5c3adc9eb5a2964",
+        "android_client_info": {
+          "package_name": "com.company.cidadeviva"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBasz-HUGkRNQnoPQR0khmr4J4Wu18EbHE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:656751697517:android:e17c9cae52eebe465a2964",
+        "android_client_info": {
+          "package_name": "com.example.app_cidadeviva"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBasz-HUGkRNQnoPQR0khmr4J4Wu18EbHE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
